@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Aidar Bagrov | Data Core</title>
+
+    <meta name="description"
+          content="Interactive personal portfolio exploring business, operations and information systems.">
+
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./script.js"></script>
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+
+    <div id="loading" hidden role="status">
+        <div class="loader">
+            <span id="percent">0%</span>
+        </div>
+
+        <p>INITIALIZING DATA CORE</p>
+    </div>
+
+
+    <!-- GRAPHICS LAYERS -->
+
+    <canvas id="world" aria-hidden="true"></canvas>
+
+    <canvas id="mist" aria-hidden="true"></canvas>
+
+    <div id="atmosphere" aria-hidden="true"></div>
+
+    <div id="osi-layer" aria-hidden="true"></div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="#home" class="brand">
+            AB / DATA CORE
+        </a>
+
+        <div class="links">
+
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#systems">IS 312</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+
+            <button id="mode" hidden>
+                Classic View
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- INTRODUCTION -->
+
+    <header id="home">
+
+        <div class="intro-copy">
+
+            <p class="eyebrow">
+                PERSONAL PORTFOLIO / 2026
+            </p>
+
+            <h1>Aidar<br>Bagrov.</h1>
+
+            <p class="intro-description">
+
+                Systems and Operations Management<br>
+
+                California State University, Northridge<br>
+
+                Business Honors Program
+
+            </p>
+
+            <a class="action" href="#about">
+                Explore my journey ↓
+            </a>
+
+        </div>
+
+
+        <figure id="intro-portrait">
+
+            <img src="./profile.JPG"
+                 alt="Portrait of Aidar Bagrov">
+
+            <figcaption>
+                AB / PERSONAL PROFILE
+            </figcaption>
+
+        </figure>
+
+    </header>
+
+
+    <!-- PORTFOLIO CHAPTERS -->
+
+    <main id="chapters">
+
+
+        <!-- 01 / ABOUT -->
+
+        <article class="poster" id="about">
+
+            <p class="eyebrow">
+                01 / PROFILE
+            </p>
+
+            <h2>About me.</h2>
+
+            <p class="lead">
+                Where business meets technology.
+            </p>
+
+            <div class="details">
+
+                <p>
+                    I am a Business Administration student
+                    specializing in Systems and Operations
+                    Management at California State University,
+                    Northridge.
+                </p>
+
+                <p>
+                    My background includes operations management,
+                    project coordination, KPI reporting and
+                    workflow management.
+                </p>
+
+                <p>
+                    I am interested in using technology,
+                    data analytics and business systems
+                    to solve real-world problems.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- 02 / EDUCATION -->
+
+        <article class="poster" id="education">
+
+            <p class="eyebrow">
+                02 / EDUCATION
+            </p>
+
+            <h2>Always learning.</h2>
+
+            <p class="lead">
+                Academic growth and professional development.
+            </p>
+
+            <div class="details">
+
+                <h3>
+                    California State University, Northridge
+                </h3>
+
+                <p>
+                    B.S. in Business Administration<br>
+                    Systems and Operations Management<br>
+                    Business Honors Program
+                </p>
+
+                <p class="meta">
+                    Expected graduation: May 2028
+                </p>
+
+                <hr>
+
+                <h3>Los Angeles Valley College</h3>
+
+                <p>
+                    Associate Degree in Business Administration
+                </p>
+
+                <p class="meta">
+                    June 2026
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- 03 / EXPERIENCE -->
+
+        <article class="poster" id="experience">
+
+            <p class="eyebrow">
+                03 / EXPERIENCE
+            </p>
+
+            <h2>Experience in motion.</h2>
+
+            <p class="lead">
+                Execution. Performance. Reliability.
+            </p>
+
+            <div class="details">
+
+                <h3>Amazon Flex</h3>
+
+                <p class="meta">
+                    Delivery Driver / Independent Contractor
+                    · Aug 2024 – Present
+                </p>
+
+                <p>
+                    Manage independent delivery routes
+                    and complete time-sensitive deliveries
+                    while maintaining accuracy and efficiency.
+                </p>
+
+                <hr>
+
+                <h3>SberMarket</h3>
+
+                <p class="meta">
+                    Operations Manager · Mar – Sep 2022
+                </p>
+
+                <p>
+                    Coordinated a team, monitored KPIs
+                    and budgets, prepared management reports
+                    and supported employee training.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- 04 / PROJECTS -->
+
+        <article class="poster" id="projects">
+
+            <p class="eyebrow">
+                04 / PROJECTS
+            </p>
+
+            <h2>Making things happen.</h2>
+
+            <p class="lead">
+                Project coordination and resource management.
+            </p>
+
+            <div class="details">
+
+                <h3>Nizhgorodstroi LLC</h3>
+
+                <p class="meta">
+                    Operations &amp; Project Coordinator
+                    · Jan 2021 – Mar 2022
+                </p>
+
+                <p>
+                    Supported procurement, documentation,
+                    scheduling, budgeting and cross-team
+                    coordination.
+                </p>
+
+                <hr>
+
+                <h3>Private Events</h3>
+
+                <p class="meta">
+                    Event Coordinator / Operations Manager
+                    · Mar 2015 – Sep 2022
+                </p>
+
+                <p>
+                    Coordinated logistics, vendors, schedules,
+                    budgets and client communication.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- 05 / LEADERSHIP -->
+
+        <article class="poster" id="leadership">
+
+            <p class="eyebrow">
+                05 / LEADERSHIP
+            </p>
+
+            <h2>Growing together.</h2>
+
+            <p class="lead">
+                Beyond the classroom.
+            </p>
+
+            <div class="details">
+
+                <h3>MISA — Director of Membership</h3>
+
+                <p>
+                    Support recruitment, membership records,
+                    communication and professional development
+                    activities.
+                </p>
+
+                <h3>Business Honors Program</h3>
+
+                <p>
+                    Honors-level academic work, leadership,
+                    networking and mentorship.
+                </p>
+
+                <h3>Professional Passport Program</h3>
+
+                <p>
+                    Career preparation through mentoring,
+                    employer engagement and workshops.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- 06 / SKILLS -->
+
+        <article class="poster" id="skills">
+
+            <p class="eyebrow">
+                06 / CAPABILITIES
+            </p>
+
+            <h2>Skills &amp; tools.</h2>
+
+            <p class="lead">
+                Business. Analytics. Systems.
+            </p>
+
+            <div class="details">
+
+                <h3>Business &amp; Analytics</h3>
+
+                <ul class="chips">
+                    <li>Business Analysis</li>
+                    <li>Process Improvement</li>
+                    <li>Project Coordination</li>
+                    <li>KPI Reporting</li>
+                    <li>Data Analysis</li>
+                    <li>Workflow Management</li>
+                </ul>
+
+                <h3>Technology</h3>
+
+                <ul class="chips">
+                    <li>SQL</li>
+                    <li>Excel</li>
+                    <li>Power BI</li>
+                    <li>Tableau</li>
+                    <li>Power Automate</li>
+                    <li>Microsoft Office</li>
+                    <li>AI Productivity Tools</li>
+                </ul>
+
+            </div>
+
+        </article>
+
+
+        <!-- 07 / INFORMATION SYSTEMS -->
+
+        <article class="poster" id="systems">
+
+            <p class="eyebrow">
+                07 / IS 312 — INTERACTIVE LAB
+            </p>
+
+            <h2>Inside information systems.</h2>
+
+            <p class="lead">
+                Data. Relationships. Networks.
+            </p>
+
+            <div class="details">
+
+                <p>
+                    The seven levels of the central sculpture
+                    represent the seven layers of the OSI model.
+                    Moving data signals illustrate communication
+                    through information infrastructure.
+                </p>
+
+                <div class="db">
+
+                    <div>
+                        <strong>CUSTOMERS</strong><br>
+                        PK: CustomerID
+                    </div>
+
+                    <span>1 → N</span>
+
+                    <div>
+                        <strong>ORDERS</strong><br>
+                        PK: OrderID<br>
+                        FK: CustomerID
+                    </div>
+
+                </div>
+
+                <label for="customer">
+                    Select a sample customer:
+                </label>
+
+                <select id="customer">
+                    <option value="1">Customer 1</option>
+                    <option value="2">Customer 2</option>
+                </select>
+
+                <pre id="query">SELECT * FROM Orders
+WHERE CustomerID = 1;</pre>
+
+                <output id="result" aria-live="polite">
+                    Matching orders: 101, 102
+                </output>
+
+                <p class="meta">
+                    Simulated SQL demonstration using sample records.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- 08 / COURSES -->
+
+        <article class="poster" id="courses">
+
+            <p class="eyebrow">
+                08 / FALL 2026
+            </p>
+
+            <h2>Current courses.</h2>
+
+            <p class="lead">
+                Knowledge in progress.
+            </p>
+
+            <div class="details">
+
+                <div class="table-wrap">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th scope="col">Course</th>
+                                <th scope="col">Title</th>
+                                <th scope="col">Units</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>IS 312</td>
+                                <td>Systems and Technologies for Managers</td>
+                                <td>3</td>
+                            </tr>
+
+                            <tr>
+                                <td>MGT 360</td>
+                                <td>Management and Organizational Behavior</td>
+                                <td>3</td>
+                            </tr>
+
+                            <tr>
+                                <td>MKT 304</td>
+                                <td>Principles of Marketing</td>
+                                <td>3</td>
+                            </tr>
+
+                            <tr>
+                                <td>BUS 312BH</td>
+                                <td>Data Literacy for Business</td>
+                                <td>3</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 09 / CAREER -->
+
+        <article class="poster" id="contact">
+
+            <p class="eyebrow">
+                09 / CAREER INTERESTS
+            </p>
+
+            <h2>Looking ahead.</h2>
+
+            <p class="lead">
+                Technology. Operations. Leadership.
+            </p>
+
+            <div class="details">
+
+                <p>
+                    My career interests include operations
+                    management, business analytics,
+                    technology operations, supply chain,
+                    project management and process improvement.
+                </p>
+
+                <p>
+                    My goal is to connect business strategy,
+                    technology and data to improve organizational
+                    performance.
+                </p>
+
+                <a class="action"
+                   href="https://www.linkedin.com/in/aidarbagrov/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Connect on LinkedIn ↗
+
+                </a>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- PROGRESS INTERFACE -->
+
+    <aside id="hud" aria-hidden="true">
+
+        <span id="chapter">00 / 09</span>
+
+        <div class="track">
+            <i id="progress"></i>
+        </div>
+
+        <span id="phase-label">
+            SCROLL TO EXPLORE ↓
+        </span>
+
+    </aside>
+
+
+    <footer>
+        © 2026 Aidar Bagrov · IS 312 Personal Website
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,1024 @@
+
+/* ==========================================
+   DATA CORE V6
+   COMPLETE STYLESHEET
+   ========================================== */
+
+:root {
+    color-scheme: light;
+
+    --ink: #1d1d1f;
+    --muted: #515154;
+    --accent: #005b94;
+    --panel: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    scroll-padding-top: 100px;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+
+    background: #f5f5f7;
+    color: var(--ink);
+
+    font: 16px/1.55
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    overflow-x: hidden;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+button,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+
+/* ==========================================
+   CLASSIC NAVIGATION
+   ========================================== */
+
+nav {
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+
+    width: min(1450px, calc(100% - 30px));
+
+    margin: 12px auto;
+    padding: 12px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 18px;
+
+    border: 1px solid #98a6b044;
+    border-radius: 40px;
+
+    background: #ffffffed;
+
+    backdrop-filter: blur(18px);
+}
+
+.brand,
+.eyebrow,
+#hud {
+    font: 500 11px/1.6 monospace;
+    letter-spacing: 2px;
+}
+
+.brand {
+    white-space: nowrap;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 19px;
+    flex-wrap: wrap;
+}
+
+.links a,
+.links button {
+    font-size: 12px;
+}
+
+.links a:hover {
+    color: var(--accent);
+    text-shadow: 0 0 12px #82b6cf44;
+}
+
+button,
+.action {
+    display: inline-block;
+
+    border: 1px solid #7899af66;
+    border-radius: 30px;
+
+    padding: 10px 16px;
+
+    background: #7098b21a;
+    color: var(--accent);
+
+    transition:
+        background .3s,
+        border-color .3s;
+}
+
+button:hover,
+.action:hover {
+    background: #7098b23a;
+    border-color: #90b5cd;
+}
+
+
+/* ==========================================
+   TYPOGRAPHY
+   ========================================== */
+
+h1 {
+    font-size: clamp(60px, 7.5vw, 120px);
+    line-height: .94;
+    letter-spacing: -.065em;
+
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+h2 {
+    font-size: clamp(30px, 3vw, 46px);
+    line-height: 1.05;
+    letter-spacing: -.04em;
+
+    margin: 12px 0;
+    font-weight: 550;
+}
+
+h3 {
+    font-size: 17px;
+    margin: 17px 0 5px;
+}
+
+p {
+    margin: 9px 0;
+    color: var(--muted);
+}
+
+.eyebrow {
+    color: var(--accent);
+}
+
+.lead {
+    color: var(--ink);
+    font-size: 17px;
+}
+
+.meta {
+    font-size: 13px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #8ba6bd33;
+    margin: 18px 0;
+}
+
+
+/* ==========================================
+   CLASSIC INTRODUCTION
+   ========================================== */
+
+#home {
+    width: min(1100px, calc(100% - 40px));
+
+    margin: auto;
+    padding: 65px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+}
+
+.intro-description {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+#intro-portrait {
+    width: min(300px, 35%);
+    flex-shrink: 0;
+    margin: 0;
+}
+
+#intro-portrait img {
+    width: 100%;
+    display: block;
+
+    aspect-ratio: 4 / 5;
+
+    object-fit: cover;
+    object-position: center 30%;
+
+    border-radius: 22px;
+}
+
+#intro-portrait figcaption {
+    margin-top: 15px;
+
+    text-align: center;
+
+    font: 10px monospace;
+    letter-spacing: 2px;
+
+    color: var(--muted);
+}
+
+
+/* ==========================================
+   CLASSIC CONTENT
+   ========================================== */
+
+.poster {
+    position: relative;
+
+    width: min(950px, calc(100% - 32px));
+
+    margin: 22px auto;
+    padding: 32px;
+
+    background: var(--panel);
+
+    border: 1px solid #aab5c644;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 35px #00000009;
+}
+
+.details {
+    margin-top: 18px;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    list-style: none;
+    padding: 0;
+}
+
+.chips li {
+    padding: 7px 13px;
+
+    font-size: 13px;
+
+    border: 1px solid #93a9bd55;
+    border-radius: 30px;
+}
+
+
+/* ==========================================
+   DATABASE DEMONSTRATION
+   ========================================== */
+
+.db {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+    margin: 15px 0;
+
+    font: 12px/1.6 monospace;
+}
+
+.db div {
+    padding: 10px 14px;
+
+    background: #718f9f13;
+
+    border: 1px solid #718f9f88;
+    border-radius: 9px;
+}
+
+select {
+    display: block;
+
+    width: 100%;
+
+    padding: 8px;
+
+    margin: 7px 0;
+
+    border: 1px solid #718f9f;
+    border-radius: 8px;
+
+    background: var(--panel);
+    color: var(--ink);
+}
+
+pre {
+    padding: 13px;
+
+    white-space: pre-wrap;
+
+    background: #111822;
+    color: #c8e7e9;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+}
+
+output {
+    color: var(--accent);
+    font: 12px monospace;
+}
+
+
+/* ==========================================
+   COURSE TABLE
+   ========================================== */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    font-size: 14px;
+}
+
+th,
+td {
+    text-align: left;
+
+    padding: 11px 8px;
+
+    border-bottom: 1px solid #8194a544;
+}
+
+th {
+    font-weight: 700;
+}
+
+footer {
+    padding: 40px;
+
+    text-align: center;
+    color: var(--muted);
+
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   LOADING SCREEN
+   ========================================== */
+
+#loading {
+    position: fixed;
+    inset: 0;
+
+    z-index: 2000;
+
+    display: grid;
+    place-content: center;
+    justify-items: center;
+
+    background: #030508;
+
+    color: #c6e1e9;
+
+    transition: opacity .65s;
+}
+
+.loader {
+    width: 130px;
+    height: 130px;
+
+    display: grid;
+    place-items: center;
+
+    position: relative;
+
+    border: 1px solid #4b7180;
+    border-radius: 50%;
+
+    background: repeating-linear-gradient(
+        125deg,
+        transparent 0 7px,
+        #25404a 8px,
+        transparent 9px
+    );
+
+    font: 22px monospace;
+}
+
+.loader::after {
+    content: "";
+
+    position: absolute;
+    inset: -13px;
+
+    border: 1px solid transparent;
+    border-top-color: #a5dde7;
+    border-bottom-color: #926b9e;
+    border-radius: 50%;
+
+    animation: loader-spin 1.8s linear infinite;
+}
+
+#percent {
+    padding: 8px;
+    background: #030508;
+}
+
+#loading p {
+    margin-top: 36px;
+    color: #9eb6c4;
+
+    font: 11px monospace;
+    letter-spacing: 3px;
+}
+
+@keyframes loader-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* ==========================================
+   HIDE GRAPHICS IN CLASSIC MODE
+   ========================================== */
+
+#world,
+#mist,
+#atmosphere,
+#osi-layer,
+#hud {
+    display: none;
+}
+
+
+/* ==========================================
+   FULLSCREEN IMMERSIVE MODE
+   ========================================== */
+
+html.immersive-root {
+    background: #080b12;
+
+    scrollbar-width: none;
+    overflow-x: clip;
+}
+
+html.immersive-root::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+body.immersive {
+    color-scheme: dark;
+
+    --ink: #f3f5fb;
+    --muted: #e1e8f2;
+    --accent: #c1e5ee;
+    --panel: #151c28;
+
+    margin: 0;
+    padding: 0;
+
+    background: #080b12;
+
+    overflow-x: clip;
+}
+
+.immersive #world,
+.immersive #mist,
+.immersive #atmosphere,
+.immersive #osi-layer {
+
+    display: block;
+
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+
+    pointer-events: none;
+}
+
+.immersive #world {
+    z-index: 0;
+}
+
+.immersive #mist {
+    z-index: 1;
+}
+
+.immersive #atmosphere {
+    z-index: 2;
+
+    background: radial-gradient(
+        ellipse at center,
+        transparent 42%,
+        rgba(0, 0, 8, .30) 100%
+    );
+}
+
+.immersive #osi-layer {
+    z-index: 3;
+}
+
+.immersive nav {
+    position: fixed;
+
+    top: 12px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    margin: 0;
+
+    background: rgba(9, 15, 24, .79);
+
+    border-color: #b2c9dc33;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 9px 40px #0005;
+}
+
+.immersive nav a {
+    color: #d7e9f4;
+}
+
+
+/* ==========================================
+   IMMERSIVE INTRO SCREEN
+   ========================================== */
+
+.immersive #home {
+    position: fixed;
+    inset: 0;
+
+    z-index: 5;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    display: block;
+
+    pointer-events: none;
+}
+
+.immersive .intro-copy {
+    position: absolute;
+
+    top: 50%;
+    left: 5vw;
+
+    width: 33vw;
+
+    transform: translateY(-50%);
+
+    opacity: var(--hero, 1);
+    pointer-events: auto;
+}
+
+.immersive .intro-copy h1 {
+    font-size: clamp(58px, 7vw, 125px);
+
+    text-shadow: 0 4px 40px #000b;
+}
+
+.immersive .intro-copy p {
+    text-shadow: 0 2px 12px #000a;
+}
+
+.immersive #home.off {
+    visibility: hidden;
+}
+
+.immersive #home.off .intro-copy {
+    pointer-events: none;
+}
+
+.immersive #intro-portrait {
+    position: absolute;
+
+    top: 50%;
+    left: 82%;
+
+    width: clamp(160px, 20vw, 320px);
+
+    transform:
+        translate(-50%, -50%)
+        scale(var(--portrait-scale, 1));
+
+    opacity: var(--portrait-fade, 1);
+
+    pointer-events: none;
+}
+
+.immersive #intro-portrait img {
+    border: 1px solid #b8c6d955;
+
+    filter: saturate(.88) contrast(1.06);
+
+    box-shadow:
+        0 25px 90px #0009,
+        0 0 60px #725aa32a;
+}
+
+
+/* ==========================================
+   INVISIBLE SCROLL TRACK
+   ========================================== */
+
+.immersive #chapters {
+    position: relative;
+
+    width: 100%;
+
+    height: var(--height, 1000vh);
+
+    z-index: 10;
+
+    pointer-events: none;
+}
+
+.immersive footer {
+    display: none;
+}
+
+
+/* ==========================================
+   FULL-SIZE 3D GLASS POSTERS
+   ========================================== */
+
+.immersive .poster {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: clamp(380px, 45vw, 720px);
+
+    max-height: 70vh;
+
+    overflow: auto;
+
+    margin: 0;
+
+    padding: clamp(24px, 2.4vw, 38px);
+
+    visibility: hidden;
+    opacity: 0;
+
+    pointer-events: none;
+
+    transform-origin: center center;
+
+    border-radius: 25px;
+
+    border: 1px solid #c5e1f477;
+
+    background:
+
+        radial-gradient(
+            ellipse at var(--lx, 20%) var(--ly, 15%),
+            rgba(169, 202, 238, .15),
+            transparent 55%
+        ),
+
+        linear-gradient(
+            145deg,
+            rgba(129, 156, 183, .15),
+            transparent 40%,
+            rgba(134, 89, 168, .17)
+        ),
+
+        linear-gradient(
+            115deg,
+            rgba(10, 17, 29, .77),
+            rgba(17, 32, 46, .50)
+        );
+
+    -webkit-backdrop-filter:
+        blur(6px)
+        saturate(145%);
+
+    backdrop-filter:
+        blur(6px)
+        saturate(145%);
+
+    box-shadow:
+
+        inset 0 1px 1px #ffffff66,
+
+        inset 2px 0 4px #a5d0e52a,
+
+        inset -2px -2px 6px #9a79c333,
+
+        0 0 0 4px #acc5df0b,
+
+        0 24px 80px #0007;
+
+    transition:
+        border-color .8s ease,
+        box-shadow .8s ease;
+
+    scrollbar-width: thin;
+    scrollbar-color: #8c9aaf66 transparent;
+}
+
+.immersive .poster.visible {
+    visibility: visible;
+}
+
+.immersive .poster.interactive {
+    pointer-events: auto;
+}
+
+.immersive .poster.active {
+    border-color: #d0e6ff99;
+}
+
+
+/* OPTICAL GLASS REFLECTION */
+
+.immersive .poster::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    border-radius: inherit;
+
+    background:
+
+        linear-gradient(
+            112deg,
+            transparent 23%,
+            rgba(213, 230, 255, .055) 40%,
+            rgba(190, 218, 245, .10) 45%,
+            transparent 58%
+        ),
+
+        radial-gradient(
+            ellipse at var(--lx, 20%) var(--ly, 15%),
+            rgba(150, 204, 233, .09),
+            transparent 65%
+        );
+
+    pointer-events: none;
+}
+
+.immersive .poster::after {
+    content: "";
+
+    position: absolute;
+    inset: 3px;
+
+    border-radius: inherit;
+
+    border-top: 1px solid #ecf6ff22;
+    border-right: 1px solid #9b8bb833;
+
+    pointer-events: none;
+}
+
+.immersive .poster:hover {
+    border-color: #d9edffbb;
+
+    box-shadow:
+        inset 0 1px 2px #ffffff77,
+        inset 0 0 26px #89b1d515,
+        0 0 0 4px #9bb8d318,
+        0 28px 100px #0008,
+        0 0 40px #718fb32a;
+}
+
+
+/* KEEP TEXT READABLE */
+
+.immersive .poster h2,
+.immersive .poster h3 {
+    color: #f5f7ff;
+    text-shadow: 0 2px 6px #0007;
+}
+
+.immersive .poster p {
+    color: #e1e9f3;
+
+    text-shadow: 0 1px 4px #000a;
+}
+
+.immersive .poster .eyebrow {
+    color: #a5cddb;
+}
+
+.immersive .poster .lead {
+    color: #e3edf7;
+}
+
+.immersive .poster .meta {
+    color: #c4cedb;
+}
+
+.immersive .poster th {
+    color: #d5edf6;
+}
+
+.immersive .poster .details {
+    display: block;
+}
+
+
+/* ==========================================
+   OSI ENGINEERING LABELS
+   ========================================== */
+
+.osi-tag {
+    position: absolute;
+
+    transform: translate(-100%, -50%);
+
+    padding: 7px 11px;
+
+    min-width: 140px;
+
+    border-right: 1px solid #b4d5e077;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(13, 25, 39, .86)
+    );
+
+    font-family: monospace;
+
+    text-align: right;
+    text-shadow: 0 2px 5px black;
+
+    opacity: 0;
+}
+
+.osi-tag strong {
+    display: block;
+
+    color: #cce5f1;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    letter-spacing: 1px;
+}
+
+.osi-tag small {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #a8bccc;
+
+    font-size: 10px;
+}
+
+.osi-tag::after {
+    content: "";
+
+    position: absolute;
+
+    left: 100%;
+    top: 50%;
+
+    width: 20px;
+    height: 1px;
+
+    background: #8eb1c8aa;
+}
+
+
+/* ==========================================
+   HUD
+   ========================================== */
+
+.immersive #hud {
+    display: grid;
+
+    position: fixed;
+
+    left: 25px;
+    bottom: 25px;
+
+    gap: 9px;
+
+    z-index: 50;
+
+    color: #d1dfeb;
+
+    pointer-events: none;
+}
+
+.track {
+    width: 160px;
+    height: 2px;
+
+    background: #738ba344;
+}
+
+.track i {
+    display: block;
+
+    height: 100%;
+    width: 0;
+
+    background: linear-gradient(
+        90deg,
+        #86bbd0,
+        #bf85bc
+    );
+}
+
+
+/* ==========================================
+   RESPONSIVE FALLBACK
+   ========================================== */
+
+@media (max-width: 1100px) {
+
+    .links {
+        gap: 10px;
+    }
+
+    .links a,
+    .links button {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #home {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+
+        padding: 40px 0;
+    }
+
+    #intro-portrait {
+        width: 180px;
+    }
+
+    .poster {
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
